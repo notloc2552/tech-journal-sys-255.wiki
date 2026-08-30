@@ -1,1 +1,1 @@
-while setting up net0 and net1 on fw01 I ran into an issue where I dont have my lan connection available. submitted a ticket with cyber.local waiting for a response currently
+while setting up net0 and net1 on fw01 I ran into an issue where I dont have my lan connection available. submitted a ticket with cyber admin waiting for a response currently
