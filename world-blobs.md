@@ -4,7 +4,7 @@ while setting up net0 and net1 on fw01 I ran into an issue where I dont have my 
 
 ## 8/31-9/6
 
-- A record: used to resolve a name to an IPv4 address
+- A Record: used to resolve a name to an IPv4 address
 
 - CNAME: Canonical Name Record, used to alias one name to another
 
