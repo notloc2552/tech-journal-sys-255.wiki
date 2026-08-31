@@ -1,1 +1,58 @@
-while setting up net0 and net1 on fw01 I ran into an issue where I dont have my lan connection available. submitted a ticket with cyber admin waiting for a response currently. got a response and now i have access to the correct lan connection. now ive successfully "cabled" my firewall vm. started up my firewall vm, assigned interfaces on option 1. assigned wan to vtnet0 and lan to vtnet1. I selected option 2 and configured my wan address and set it to my assigned address listed in the class document. setup my lan connection aswell under option 2. now i have switched over to working on my windows machine. i set the networking hardware to be my lan connection i set up on my firewall. started up the windows vm. to send ctrl alt delete you have to open up the sidebar. logged in to windows. set the pc name to be wks01-colton. restarted the computer. setup ipv4 connection on windows aswell. ip set to 10.0.5.100. went through microsoft edge and setup pfsense. unchecked box in wan setup to allow other private networks in through lan. then went back to fw1 and pinged champlain.edu. the result was successfull. went back to windows and run whoami, hostname, ipconfig, and ping -n 1 google.com. then i used the tracert -h 3 champlain.edu to see my hops and make sure my network was set up correct.
+# Lab 01 - Virtual Firewall and Windows Client Configuration
+
+## Overview
+Set up a virtual firewall (fw01, pfSense) and a Windows workstation (wks01) to establish
+a routed LAN/WAN network, connecting my student LAN to the internet.
+
+## Firewall (fw01) Setup
+
+**Network adapters**
+- Ran into an issue where my LAN connection wasn't available when configuring net0/net1.
+- Submitted a ticket to Cyber Admin and waited for a response.
+- Once resolved, I had access to the correct LAN connection and successfully "cabled"
+  the firewall VM (net0 → WAN, net1 → LAN).
+
+**Interface assignment**
+- Powered on the firewall VM and used Option 1 to assign interfaces.
+- Assigned WAN to `vtnet0` and LAN to `vtnet1`.
+
+**IP configuration**
+- Used Option 2 to configure the WAN address, setting it to my assigned IP from the
+  class network document.
+- Also configured the LAN interface under Option 2.
+
+## Windows Client (wks01) Setup
+
+**VM networking**
+- Set the VM's network hardware to use the LAN connection configured on the firewall.
+- Started the Windows VM.
+  - Note: to send Ctrl+Alt+Delete, you need to open the sidebar menu first.
+- Logged into Windows.
+
+**Hostname**
+- Set the PC name to `wks01-colton` and restarted the computer.
+
+**IPv4 configuration**
+- Manually configured the IPv4 settings, setting the IP to `10.0.5.100`.
+
+## pfSense Web Configuration
+- Accessed pfSense through Microsoft Edge on the Windows VM.
+- During WAN setup, unchecked the box blocking private networks from entering via WAN
+  (needed since our "WAN" is itself a private range).
+
+## Testing & Verification
+
+**From fw01:**
+- Pinged `champlain.edu` — successful.
+
+**From wks01 (PowerShell):**
+- Ran `whoami`, `hostname`, `ipconfig`, and `ping -n 1 google.com` to confirm identity
+  and connectivity.
+- Ran `tracert -h 3 champlain.edu` to check the first 3 hops and confirm traffic was
+  routing correctly from my LAN out through the firewall.
+
+## Unfamiliar Terms
+*(add your Deliverable 5 answers here — e.g. MAC address, subnet mask, RFC1918, etc.)*
+
+---
+[← Back to Home](Home)
