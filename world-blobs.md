@@ -4,14 +4,14 @@ while setting up net0 and net1 on fw01 I ran into an issue where I dont have my 
 
 ## 8/31-9/6
 
-A record: used to resolve a name to an IPv4 address
+- A record: used to resolve a name to an IPv4 address
 
-CNAME: Canonical Name Record, used to alias one name to another
+- CNAME: Canonical Name Record, used to alias one name to another
 
-AAAA: Address Record, used to resolve a name to an IPv6 address
+- AAAA: Address Record, used to resolve a name to an IPv6 address
 
-PTR: Pointer Record, used to resolve IPv4 address to a name (inverse query)
+- PTR: Pointer Record, used to resolve IPv4 address to a name (inverse query)
 
-MX: Mail Exchange, used to identify the email servers for a domain
+- MX: Mail Exchange, used to identify the email servers for a domain
 
-SRV: Service Locator, used to locate service such as SIP....
+- SRV: Service Locator, used to locate service such as SIP....
