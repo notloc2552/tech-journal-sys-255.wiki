@@ -15,3 +15,4 @@ while setting up net0 and net1 on fw01 I ran into an issue where I dont have my 
 - MX: Mail Exchange, used to identify the email servers for a domain
 
 - SRV: Service Locator, used to locate service such as SIP....
+
