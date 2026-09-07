@@ -10,4 +10,6 @@ Welcome to the tech-journal-sys-255 wiki!
 
 ## Week 3 (9/7-9/13)
 
+linux. 
+
 [[Lab 03]]
