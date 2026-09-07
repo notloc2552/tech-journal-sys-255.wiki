@@ -1,1 +1,1 @@
-changed network adapter to lan connection. went to sign in and the default password was not working. contacted cyber-admin, they said the password was from 2025 and not the current 2026 one.
+changed network adapter to lan connection. went to sign in and the default password was not working. contacted cyber-admin, they said the password was from 2025 and not the current 2026 one. changed the password
