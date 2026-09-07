@@ -7,3 +7,7 @@ Welcome to the tech-journal-sys-255 wiki!
 ## Week 2 (8/31-9/6)
 
 [[Lab 02]]
+
+## Week 3 (9/7-9/13)
+
+[[Lab 03]]
