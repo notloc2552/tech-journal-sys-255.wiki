@@ -1,6 +1,6 @@
 all commands used for file permission assignment.
 
-'''bash
+```bash
 useradd Alice
 useradd Bob
 useradd Charlie
@@ -28,4 +28,4 @@ chown Alice:Management /management/bobreview.txt
 chmod 640 /management/bobreview.txt
 chown root:Management /management
 chmod 750 /management
-'''
+```
