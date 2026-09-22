@@ -34,3 +34,7 @@ Welcome to the tech-journal-sys-255 wiki!
 linux. 
 
 [[Lab 03]]
+
+## Week 4 (9/14-9/20)
+
+[[Lab 04]]
