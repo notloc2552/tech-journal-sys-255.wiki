@@ -38,3 +38,16 @@ linux.
 ## Week 4 (9/14-9/20)
 
 [[Lab 04]]
+
+## Week 5 (9/21-9/27)
+
+[[Lab 05]]
+
+## Week 6 (9/28-10/4)
+
+Had first assessment and lab got reset
+
+## Week 7 (10/5-10/11)
+
+[[Lab 07]]
+
